@@ -18,4 +18,4 @@ def test_logout(user_active):
 #test_login("admin", "1234")
 test_logout(test_login("admin", "1234"))
 test_logout(test_login("user", "0000"))
-print("Este es un update desde GitHub")
+print("Este es un update desde la nueva Rama")
